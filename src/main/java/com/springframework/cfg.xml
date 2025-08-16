@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.springframework.org/schema/beans
+  https://www.springframework.org/schema/beans/spring-beans.xsd"
+  >
+ 
+ <bean name="AmmarData" class="com.springframework.Student">
+ 	
+ 	<property name="sname">
+ 		<value>Ammar Ansari</value>
+ 	</property>
+ 	<property name="sid">
+ 		<value>1</value>
+ 	</property>
+ 	<property name="sAddress" ref="AmmarAddress" />
+ </bean>
+ 
+ 
+ 	<bean name="AmmarAddress" class="com.springframework.Address">
+ 		
+ 			<property name="aid"><value>1</value></property>
+ 			<property name="street"><value>Sakinaka 90 feet road</value></property>
+ 	</bean>
+ 
+  
+  </beans>

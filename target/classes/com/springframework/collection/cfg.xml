@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.springframework.org/schema/beans
+  https://www.springframework.org/schema/beans/spring-beans.xsd"
+  >
+ 	<bean name="WaheedPune" class="com.springframework.collection.Employee">
+ 	
+ 		<property name="name" value="Waheed Singh"></property>
+ 		<property name="phoneNo">
+ 			<list>
+ 				<value>9892564710</value>
+ 				<value>9892564712</value>
+ 				<value>9892564713</value>
+ 			</list>
+ 		</property>
+ 		
+ 		<property name="address">
+ 		
+ 			<set>
+ 				<value>Sakinaka</value>
+ 				<value>Tilak Nagar</value>
+ 				<value>90 Feet Road</value>
+ 				<value>Cake Ground</value>
+ 			</set>
+ 		
+ 		</property>
+ 		
+ 		
+ 		<property name="course">
+ 		
+ 		<map>
+ 		
+ 		
+ 			<entry key="fullstack java" value="1year" />
+ 			<entry key="mern stack" value="1year" />
+ 			<entry  key="python" value="6months"/>
+ 		</map>
+ 		
+ 		</property>
+ 	
+ 	</bean>
+ 
+ 
+  
+  </beans>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+		https://www.springframework.org/schema/beans/spring-beans.xsd">
+	
+	<bean name="emp1" class="com.springframework.standalone.collection.Employee">
+	
+		<property name="name" value="Ammar Ansari"></property>
+		<property name="phone">
+			<list>
+				<value>9892564710</value>
+				<value>1234567890</value>
+				<value>12345678911</value>
+			</list>
+		</property>
+		
+		<property name="addresses">
+		
+		<set>
+		
+			<value>Lucknow</value>
+			<value>Mumbai</value>
+		
+		</set>
+		
+		</property>
+		
+		<property name="certification">
+			<map>
+			
+				<entry key="html" value="1.5months" />
+				<entry key="css" value="2months" />
+				<entry key="javascript" value="3months" />
+			
+			</map>
+		</property>
+		<property name="properties">
+		
+			<props>
+			
+				<prop key="driver">com.mysql.jdbc.Driver</prop>
+				<prop key="username">root</prop>
+				<prop key="password">root</prop>
+			
+			</props>
+		
+		</property>
+	
+	</bean>
+	
+	</beans>

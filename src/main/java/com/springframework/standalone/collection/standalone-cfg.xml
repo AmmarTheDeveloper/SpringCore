@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+		https://www.springframework.org/schema/beans/spring-beans.xsd
+		http://www.springframework.org/schema/util
+		https://www.springframework.org/schema/util/spring-util.xsd"
+		xmlns:util="http://www.springframework.org/schema/util"
+		>
+		
+		<util:list list-class="java.util.LinkedList" id="emp1-phone-nos">
+				<value>9892564710</value>
+				<value>1234567890</value>
+				<value>12345678911</value>
+		</util:list>
+		
+		<util:set set-class="java.util.HashSet" id="emp1-addresses">
+			<value>Delhi</value>
+			<value>Uttarpradesh</value>
+		</util:set>
+		
+		
+		<util:map map-class="java.util.HashMap" id="emp1-certifications">
+			<entry key="react"  value="1months" />
+			<entry key="noddejs" value="1.5months" />
+			<entry key="mongodb" value="1months" />
+		</util:map>
+		
+		<util:properties id="emp1-properties">
+				<prop key="driver">com.mysql.cj.jdbc.Driver</prop>
+				<prop key="username">AmmarTheDeveloper</prop>
+				<prop key="password">12345</prop>
+		</util:properties>
+	
+	<bean name="emp1" class="com.springframework.standalone.collection.Employee">
+	
+		<property name="name" value="Ammar Ansari"></property>
+		<property name="phone" ref="emp1-phone-nos"/>	
+		<property name="addresses">
+			<ref bean="emp1-addresses" />
+		</property>
+		<property name="certification" ref="emp1-certifications" />
+		<property name="properties" ref="emp1-properties" />
+	
+	</bean>
+	
+	</beans>
